@@ -1,6 +1,6 @@
 <div align=center> 
 
-# ReSQue 🚨: Representative Surrogate Query for<br>Streaming Video KV Cache Compression
+# ReSQue🚨: Representative Surrogate Query for<br>Streaming Video KV Cache Compression
 
 [Daehyeon Choi](https://choidaedae.github.io) $^1$, [Sangwoo Youn](https://sang-w00.github.io) $^1$, [Chanho Park](https://charlieppark.kr) $^1$, [Jaihoon Kim](https://jh27kim.github.io/) $^1$,
 

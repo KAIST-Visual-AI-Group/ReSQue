@@ -9,7 +9,7 @@
 **$^1$ KAIST**   **$^2$ NVIDIA**
 
 <p>
-<a href='https://resque-streaming-kv.github.io/ReSQue.pdf'><img src='https://img.shields.io/static/v1?&logo=adobeacrobatreader&label=Paper&message=PDF&color=B31B1B'></a>
+<a href='https://arxiv.org/abs/2611.41446'><img src='https://img.shields.io/static/v1?&logo=arxiv&label=Paper&message=Arxiv:ReSQue&color=B31B1B'></a>
 <a href='https://resque-streaming-kv.github.io/'><img src='https://img.shields.io/badge/Project-Page-blue'></a>
 </p>
 
